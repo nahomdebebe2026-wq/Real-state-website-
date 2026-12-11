@@ -1,11 +1,33 @@
-<div align="center">
+# ESTATELY
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An immersive 3D real estate marketplace and content management platform.
 
-  <h1>Built with AI Studio</h2>
+## Technologies Used
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Frontend**: React 19, TypeScript, Vite
+- **Styling & Motion**: Tailwind CSS, Motion, Lucide Icons
+- **3D Graphics**: Three.js
+- **Backend & Auth**: Firebase Authentication, Cloud Firestore
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Installation & Setup
 
-</div>
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+2. **Start the development server**:
+   ```bash
+   npm run dev
+   ```
+
+3. **Build for production**:
+   ```bash
+   npm run build
+   ```
+
+4. **Lint and type check**:
+   ```bash
+   npm run lint
+   npm run lint:rules
+   ```
